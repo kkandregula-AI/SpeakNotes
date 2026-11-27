@@ -1,8 +1,8 @@
 /* SpeakNotes service worker — offline app shell. Bump VERSION on each deploy. */
-const VERSION = 'speaknotes-v4';
+const VERSION = 'speaknotes-v5';
 const SHELL = [
   './', './index.html', './manifest.webmanifest',
-  './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png'
+  './icon.svg', './apple-touch-icon.png', './icon-192.png', './icon-512.png', './icon-maskable-512.png'
 ];
 
 self.addEventListener('install', e => {
